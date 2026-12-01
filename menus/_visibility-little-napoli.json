@@ -978,8 +978,6 @@
   "KIOSK"
  ],
  "Dinner / Sides / Dog Salmon": [
-  "ORDERING_PARTNERS",
-  "TOAST_ONLINE_ORDERING",
   "POS",
   "KIOSK"
  ],
@@ -2841,26 +2839,6 @@
   "POS"
  ],
  "Happy Hour / HH Pizza / HH San Vito": [
-  "POS"
- ],
- "Happy Hour / HH Pizza / HH Cheese Pizza": [
-  "ORDERING_PARTNERS",
-  "TOAST_ONLINE_ORDERING",
-  "POS"
- ],
- "Happy Hour / HH Pizza / HH Pepperoni Pizza": [
-  "ORDERING_PARTNERS",
-  "TOAST_ONLINE_ORDERING",
-  "POS"
- ],
- "Happy Hour / HH Pizza / HH Fangool": [
-  "ORDERING_PARTNERS",
-  "TOAST_ONLINE_ORDERING",
-  "POS"
- ],
- "Happy Hour / HH Pizza / HH Nectarine Pie": [
-  "ORDERING_PARTNERS",
-  "TOAST_ONLINE_ORDERING",
   "POS"
  ],
  "Happy Hour / HH Cocktails / Alitalia HH": [

@@ -2,8 +2,8 @@
  "restaurant": "Little Napoli",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-11-29T01:50:39.848+0000",
- "updated": "2026-12-01T22:22:45.445Z",
+ "toastLastUpdated": "2026-12-01T22:31:13.587+0000",
+ "updated": "2026-12-01T22:31:56.044Z",
  "notes": [
   "Little Napoli is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -1018,34 +1018,6 @@
        "price": 15,
        "flags": [],
        "guid": "aa73d51b-9dc0-4f4c-89fa-7b244d7865f9"
-      },
-      {
-       "name": "Cheese Pizza",
-       "description": "",
-       "price": 15,
-       "flags": [],
-       "guid": "adeae06c-962d-45a6-aa8e-e7d5eb349eaf"
-      },
-      {
-       "name": "Pepperoni Pizza",
-       "description": "",
-       "price": 15,
-       "flags": [],
-       "guid": "85e98e56-f5ff-4d30-bd46-81074c50b8bf"
-      },
-      {
-       "name": "Fangool",
-       "description": "",
-       "price": 15,
-       "flags": [],
-       "guid": "bcc3ee99-99d8-42a2-a5d3-d5fb7d316603"
-      },
-      {
-       "name": "Nectarine Pie",
-       "description": "",
-       "price": 15,
-       "flags": [],
-       "guid": "bb53ff0a-98e4-4f6b-8d01-647bb2256eb0"
       }
      ]
     },

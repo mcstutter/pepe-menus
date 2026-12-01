@@ -534,13 +534,7 @@
   "POS",
   "KIOSK"
  ],
- "Food / Dessert / Strawberry Creme Pie": [
-  "ORDERING_PARTNERS",
-  "TOAST_ONLINE_ORDERING",
-  "POS",
-  "KIOSK"
- ],
- "Food / Dessert / Peach Cream Pie": [
+ "Food / Dessert / Cream Pie": [
   "ORDERING_PARTNERS",
   "TOAST_ONLINE_ORDERING",
   "POS",

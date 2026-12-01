@@ -2,8 +2,8 @@
  "restaurant": "Vesuvio",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-11-29T00:22:57.330+0000",
- "updated": "2026-12-01T22:20:24.791Z",
+ "toastLastUpdated": "2026-12-01T22:31:21.704+0000",
+ "updated": "2026-12-01T22:31:55.573Z",
  "notes": [
   "Vesuvio is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -899,18 +899,11 @@
        "guid": "5683af25-6be1-4e61-aaae-c9bd60de0a39"
       },
       {
-       "name": "Strawberry Creme Pie",
-       "description": "bavarian cream, big enough to share",
+       "name": "Cream Pie",
+       "description": "seasonal fruit, bavarian cream, big enough to share",
        "price": 20,
        "flags": [],
        "guid": "36388d16-e4f6-45e2-86b6-4ba7cc4660c6"
-      },
-      {
-       "name": "Peach Cream Pie",
-       "description": "bavarian cream, big enough to share",
-       "price": 20,
-       "flags": [],
-       "guid": "451ea8f4-d410-482e-8c12-fff2bdb6e4c6"
       },
       {
        "name": "Black & White Cannoli",
