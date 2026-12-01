@@ -76,7 +76,8 @@
       "alwaysShow": [],
       "stripSuffixes": [
         " (Half Portion)",
-        " (Cup)"
+        " (Cup)",
+        " HH"
       ],
       "rename": {
         "Margherita Pizza": "Margherita"
