@@ -47,7 +47,7 @@
         "Nectarine Pie"
       ],
       "channels": [
-        "TOAST_ONLINE_ORDERING"
+        "POS"
       ],
       "alwaysShow": [
         "HH Red",
@@ -72,6 +72,10 @@
       "alwaysShow": [
         "Crème Brulée",
         "Salted Caramel Affogato"
+      ],
+      "hideItems": [
+        "Hazelnut Gelato",
+        "Salted Caramel Gelato"
       ]
     },
     {

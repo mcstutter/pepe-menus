@@ -19,7 +19,20 @@
       "channels": [
         "TOAST_ONLINE_ORDERING"
       ],
-      "alwaysShow": []
+      "alwaysShow": [
+        "Mushroom Side"
+      ],
+      "hideInGroups": {
+        "Pasta": [
+          "Truffled Gnocchi"
+        ],
+        "Sides": [
+          "Parmesan Mashed Potatoes"
+        ]
+      },
+      "rename": {
+        "Mushroom Side": "Sautéed Mushrooms"
+      }
     },
     {
       "toastName": "Lunch",
@@ -37,7 +50,19 @@
         "Off Menu",
         "Kids",
         "Mezza Mezza"
-      ]
+      ],
+      "stripSuffixes": [
+        " (Lunch)"
+      ],
+      "hideInGroups": {
+        "Panini": [
+          "McSuvio Burger"
+        ],
+        "Sides": [
+          "Parmesan Mashed Potatoes",
+          "Truffle Fries"
+        ]
+      }
     },
     {
       "toastName": "Happy Hour",
@@ -46,9 +71,16 @@
       "subtitle": "Sunday through Friday, 4:00 to 6:00 pm, in Bar Napoli.",
       "pdf": "",
       "channels": [
-        "TOAST_ONLINE_ORDERING"
+        "POS"
       ],
-      "alwaysShow": []
+      "alwaysShow": [],
+      "stripSuffixes": [
+        " (Half Portion)",
+        " (Cup)"
+      ],
+      "rename": {
+        "Margherita Pizza": "Margherita"
+      }
     },
     {
       "toastName": "Dinner",
@@ -284,7 +316,9 @@
     "Pizza Dough",
     "^Birthday",
     "Biscotti",
-    "^Vanilla Ice Cream"
+    "^Vanilla Ice Cream",
+    "^Dog ",
+    "for Dog$"
   ],
   "hideZeroPrice": true,
   "rename": {
