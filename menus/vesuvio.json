@@ -3,7 +3,7 @@
  "location": "Carmel-by-the-Sea",
  "source": "toast",
  "toastLastUpdated": "2026-11-29T00:22:57.330+0000",
- "updated": "2026-11-29T02:30:52.489Z",
+ "updated": "2026-12-01T22:20:24.791Z",
  "notes": [
   "Vesuvio is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -897,20 +897,6 @@
        "price": 14,
        "flags": [],
        "guid": "5683af25-6be1-4e61-aaae-c9bd60de0a39"
-      },
-      {
-       "name": "Hazelnut Gelato",
-       "description": "",
-       "price": 9,
-       "flags": [],
-       "guid": "d297f734-6ac9-436c-a239-4e47ba2e1d34"
-      },
-      {
-       "name": "Salted Caramel Gelato",
-       "description": "",
-       "price": 9,
-       "flags": [],
-       "guid": "7b183b93-0966-4a15-9bd5-0dba98b28eb8"
       },
       {
        "name": "Strawberry Creme Pie",
@@ -2177,5 +2163,5 @@
    ]
   }
  ],
- "configHash": "d10fbfc57eac"
+ "configHash": "be33d17b9f70"
 }

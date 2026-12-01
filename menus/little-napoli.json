@@ -3,7 +3,7 @@
  "location": "Carmel-by-the-Sea",
  "source": "toast",
  "toastLastUpdated": "2026-11-29T01:50:39.848+0000",
- "updated": "2026-11-29T02:30:52.915Z",
+ "updated": "2026-12-01T22:20:25.360Z",
  "notes": [
   "Little Napoli is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -239,15 +239,6 @@
        "guid": "79588f03-771e-46be-ba56-b016007cedce"
       },
       {
-       "name": "Truffled Gnocchi",
-       "description": "baked gnocchi, tartufata, fonduta di fontina",
-       "price": 22,
-       "flags": [
-        "vg"
-       ],
-       "guid": "97a5efe3-59ba-4178-8347-bc84df53d7d6"
-      },
-      {
        "name": "Veal Ravioli",
        "description": "slow-braised veal, wild mushroom, porcini cream reduction",
        "price": 35,
@@ -463,11 +454,13 @@
        "guid": "7baa31f8-11fb-44ca-be12-73edba58a5e4"
       },
       {
-       "name": "Parmesan Mashed Potatoes",
+       "name": "Sautéed Mushrooms",
        "description": "",
        "price": 9,
-       "flags": [],
-       "guid": "590ab9a6-e117-4a58-b142-54eb7c22ed5e"
+       "flags": [
+        "vg"
+       ],
+       "guid": "59ed32e1-da78-4873-824c-fecd3b51b20d"
       },
       {
        "name": "Seasoned Fries",
@@ -486,13 +479,6 @@
         "vg"
        ],
        "guid": "ad892317-4ed6-4756-818b-0e9ba83c4d07"
-      },
-      {
-       "name": "Dog Salmon",
-       "description": "",
-       "price": 18,
-       "flags": [],
-       "guid": "177a5d5f-7567-40ff-8d94-96880adf917e"
       }
      ]
     }
@@ -508,7 +494,7 @@
      "name": "Appetizers",
      "items": [
       {
-       "name": "Calamari Fritti (Lunch)",
+       "name": "Calamari Fritti",
        "description": "aioli della casa",
        "price": 21,
        "flags": [],
@@ -540,7 +526,7 @@
        "guid": "64b21505-bca7-4729-a65b-47ef5f2c73b0"
       },
       {
-       "name": "Beef Carpaccio (Lunch)",
+       "name": "Beef Carpaccio",
        "description": "seared eye round, thinly sliced, capers, dijon aioli, arugula, parmigiano, crostini",
        "price": 25,
        "flags": [],
@@ -568,21 +554,21 @@
      "name": "Salad \\ Soup",
      "items": [
       {
-       "name": "Amalfi (Lunch)",
+       "name": "Amalfi",
        "description": "romaine, prawns, bay shrimp, gorgonzola, avocado, caesar dressing",
        "price": 25,
        "flags": [],
        "guid": "2a6c51fe-c9f8-4f7a-846a-941e6766879c"
       },
       {
-       "name": "Caesar (Lunch)",
+       "name": "Caesar",
        "description": "romaine, radicchio, endive, house croutons, parmigiano, breadcrumb, white anchovy",
        "price": 16,
        "flags": [],
        "guid": "ff197e67-07bc-48a2-bed9-fa03c7521f0b"
       },
       {
-       "name": "Di Stefano (Lunch)",
+       "name": "Di Stefano",
        "description": "crispy goat cheese, roasted beets, mixed greens, fig-balsamic vinaigrette",
        "price": 18,
        "flags": [
@@ -642,13 +628,6 @@
        "guid": "211cd696-dfe8-44be-bb56-e67cbf5d9c1c"
       },
       {
-       "name": "McSuvio Burger",
-       "description": "8 oz. custom-ground patty, onion confit, cambozola, aioli, ‘way-good’ fries",
-       "price": 27,
-       "flags": [],
-       "guid": "2540f9a9-707b-42c3-a009-2b19467a1865"
-      },
-      {
        "name": "Ronny's Prosciutto & Burrata",
        "description": "pesto, pèpe bumba calabrian chili, arugula, roasted red pepper",
        "price": 25,
@@ -693,7 +672,7 @@
        "guid": "7ea44e29-0da7-4848-979c-a4e2cd13bc56"
       },
       {
-       "name": "Pesto Genovese (Lunch)",
+       "name": "Pesto Genovese",
        "description": "creamy basil pesto, asparagus, potatoes, tagliatelle",
        "price": 29,
        "flags": [
@@ -817,14 +796,14 @@
      "name": "Specialties",
      "items": [
       {
-       "name": "Chicken Parmigiana (Lunch)",
+       "name": "Chicken Parmigiana",
        "description": "add spaghetti marinara or pappardelle alfredo $5",
        "price": 34,
        "flags": [],
        "guid": "271a19d3-0791-4b4c-b06e-ee6f1e67c58e"
       },
       {
-       "name": "Cioppino (Lunch)",
+       "name": "Cioppino",
        "description": "the legendary tomato-seafood stew of Italian fishermen of Monterey Bay. add spaghetti +5",
        "price": 39,
        "flags": [],
@@ -891,13 +870,6 @@
        "guid": "7baa31f8-11fb-44ca-be12-73edba58a5e4"
       },
       {
-       "name": "Parmesan Mashed Potatoes",
-       "description": "",
-       "price": 9,
-       "flags": [],
-       "guid": "590ab9a6-e117-4a58-b142-54eb7c22ed5e"
-      },
-      {
        "name": "Seasoned Fries",
        "description": "",
        "price": 9,
@@ -905,15 +877,6 @@
         "vg"
        ],
        "guid": "8bee41dc-9e43-42bc-913e-16c18c5b748f"
-      },
-      {
-       "name": "Truffle Fries",
-       "description": "with parmigiano reggiano",
-       "price": 16,
-       "flags": [
-        "vg"
-       ],
-       "guid": "178a77a9-b855-4090-83b9-1d72b2f86ac4"
       }
      ]
     }
@@ -929,6 +892,31 @@
      "name": "Small Bites",
      "items": [
       {
+       "name": "Artichoke Crocchette (2)",
+       "description": "",
+       "price": 8,
+       "flags": [
+        "vg"
+       ],
+       "guid": "d9ecbe9e-377b-47d8-9118-fd4cad62c2a1"
+      },
+      {
+       "name": "Caesar",
+       "description": "",
+       "price": 8,
+       "flags": [],
+       "guid": "13e15d9d-01c5-448a-88ce-bf7d671c8763"
+      },
+      {
+       "name": "Di Stefano",
+       "description": "",
+       "price": 8,
+       "flags": [
+        "vg"
+       ],
+       "guid": "241ff65e-218a-4efa-8f3e-10ae85de8cf4"
+      },
+      {
        "name": "Garlic Bread",
        "description": "",
        "price": 8,
@@ -938,6 +926,40 @@
        "guid": "5dee076f-895d-4ea0-8727-bdd4d20f51a7"
       },
       {
+       "name": "Meatball Lollipops (2)",
+       "description": "",
+       "price": 8,
+       "flags": [],
+       "guid": "1e1a4049-0f1c-47a1-906e-471b16ab54a7"
+      },
+      {
+       "name": "Risotto Arancini (2)",
+       "description": "",
+       "price": 8,
+       "flags": [
+        "vg"
+       ],
+       "guid": "d5447243-fd72-4983-9f87-ed8f8c6f582e"
+      },
+      {
+       "name": "Truffle Fries",
+       "description": "",
+       "price": 8,
+       "flags": [
+        "vg"
+       ],
+       "guid": "10193a6e-85f9-4693-837f-3a873e94664f"
+      },
+      {
+       "name": "Truffle Gnocchi",
+       "description": "",
+       "price": 8,
+       "flags": [
+        "vg"
+       ],
+       "guid": "59f78785-8b8c-4b2e-b9ba-cb01748b33bb"
+      },
+      {
        "name": "Mini Cheese Plate",
        "description": "",
        "price": 8,
@@ -945,7 +967,7 @@
        "guid": "d438aca2-3db0-4d4e-ba37-28648f27659f"
       },
       {
-       "name": "White Bean & Vegetable Soup (Cup)",
+       "name": "White Bean & Vegetable Soup",
        "description": "",
        "price": 8,
        "flags": [],
@@ -956,6 +978,47 @@
     {
      "name": "Pizza",
      "items": [
+      {
+       "name": "Margherita",
+       "description": "",
+       "price": 15,
+       "flags": [
+        "vg"
+       ],
+       "guid": "462324b1-c806-4d54-8a01-70cd10e8434e"
+      },
+      {
+       "name": "Diavola",
+       "description": "",
+       "price": 15,
+       "flags": [],
+       "guid": "89e6e232-4208-480d-9352-fd767500187c"
+      },
+      {
+       "name": "White Truffle Pie",
+       "description": "",
+       "price": 15,
+       "flags": [
+        "vg"
+       ],
+       "guid": "d5767f6e-12a0-4ba3-a49d-d55750029515"
+      },
+      {
+       "name": "Abruzzese",
+       "description": "",
+       "price": 15,
+       "flags": [
+        "vg"
+       ],
+       "guid": "7821d76a-3e83-4e20-9e4a-0937fb8abf7d"
+      },
+      {
+       "name": "San Vito",
+       "description": "",
+       "price": 15,
+       "flags": [],
+       "guid": "aa73d51b-9dc0-4f4c-89fa-7b244d7865f9"
+      },
       {
        "name": "Cheese Pizza",
        "description": "",
@@ -1029,6 +1092,20 @@
     {
      "name": "Beer/Wine",
      "items": [
+      {
+       "name": "Red",
+       "description": "",
+       "price": 9,
+       "flags": [],
+       "guid": "b68069ec-cccd-498e-bbdf-9229c7663650"
+      },
+      {
+       "name": "White",
+       "description": "",
+       "price": 8,
+       "flags": [],
+       "guid": "250dd76a-97dd-40f2-bd61-9a01b5c18c32"
+      },
       {
        "name": "Mai Tai IPA",
        "description": "",
@@ -2987,5 +3064,5 @@
    ]
   }
  ],
- "configHash": "a6c5095c89b4"
+ "configHash": "5179aadd8fc8"
 }
