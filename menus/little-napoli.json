@@ -3,7 +3,7 @@
  "location": "Carmel-by-the-Sea",
  "source": "toast",
  "toastLastUpdated": "2026-11-29T01:50:39.848+0000",
- "updated": "2026-12-01T22:20:25.360Z",
+ "updated": "2026-12-01T22:22:45.445Z",
  "notes": [
   "Little Napoli is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -1053,35 +1053,35 @@
      "name": "Cocktails",
      "items": [
       {
-       "name": "Alitalia HH",
+       "name": "Alitalia",
        "description": "",
        "price": 10,
        "flags": [],
        "guid": "d4ab1ee9-0afb-4f32-94cf-69ca8efbf231"
       },
       {
-       "name": "Benevento Beach Club HH",
+       "name": "Benevento Beach Club",
        "description": "",
        "price": 10,
        "flags": [],
        "guid": "d74bf442-b10e-4f37-b38b-0b991e9366a5"
       },
       {
-       "name": "Bougainvillea HH",
+       "name": "Bougainvillea",
        "description": "",
        "price": 10,
        "flags": [],
        "guid": "54ba441a-d832-4db0-b663-b5981bfea603"
       },
       {
-       "name": "DPL Negroni HH",
+       "name": "DPL Negroni",
        "description": "",
        "price": 10,
        "flags": [],
        "guid": "ab21ee44-87ae-4ea8-9c59-bf297c239a7a"
       },
       {
-       "name": "Espresso Martini HH",
+       "name": "Espresso Martini",
        "description": "",
        "price": 10,
        "flags": [],
@@ -3064,5 +3064,5 @@
    ]
   }
  ],
- "configHash": "5179aadd8fc8"
+ "configHash": "be71baad568e"
 }
