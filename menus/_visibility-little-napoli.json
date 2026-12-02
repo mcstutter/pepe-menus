@@ -1661,6 +1661,26 @@
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
+ "Drinks / Cocktails / Rum Rum Reindeer": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Drinks / Cocktails / White Cranberry Cosmo": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Drinks / Cocktails / Yule Mule": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Drinks / Cocktails / Sleigh Bell Spritz": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
  "Drinks / Cognac/Grappa / Candolini Bianca": [
   "ORDERING_PARTNERS",
   "TOAST_ONLINE_ORDERING",
@@ -2839,6 +2859,11 @@
   "POS"
  ],
  "Happy Hour / HH Pizza / HH San Vito": [
+  "POS"
+ ],
+ "Happy Hour / HH Pizza / HH Di Parma": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
   "POS"
  ],
  "Happy Hour / HH Cocktails / Alitalia HH": [

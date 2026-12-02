@@ -2006,7 +2006,7 @@
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
- "Drinks / Liqueurs/Cordials / Nonino": [
+ "Drinks / Liqueurs/Cordials / Amaro Nonino": [
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
@@ -2419,6 +2419,10 @@
   "POS"
  ],
  "Happy Hour / HH Pizza / HH Nectarine Pie": [
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Happy Hour / HH Pizza / HH Di Parma": [
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],

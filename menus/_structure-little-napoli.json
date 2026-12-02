@@ -344,7 +344,7 @@
    {
     "name": "Cocktails",
     "depth": 0,
-    "items": 27,
+    "items": 31,
     "visibility": [
      "ORDERING_PARTNERS",
      "TOAST_ONLINE_ORDERING",
@@ -636,7 +636,7 @@
    {
     "name": "HH Pizza",
     "depth": 0,
-    "items": 5,
+    "items": 6,
     "visibility": [
      "ORDERING_PARTNERS",
      "TOAST_ONLINE_ORDERING",

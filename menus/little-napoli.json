@@ -2,8 +2,8 @@
  "restaurant": "Little Napoli",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-12-01T22:31:13.587+0000",
- "updated": "2026-12-01T22:31:56.044Z",
+ "toastLastUpdated": "2026-12-02T02:59:04.534+0000",
+ "updated": "2026-12-02T12:11:55.589Z",
  "notes": [
   "Little Napoli is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -1018,6 +1018,13 @@
        "price": 15,
        "flags": [],
        "guid": "aa73d51b-9dc0-4f4c-89fa-7b244d7865f9"
+      },
+      {
+       "name": "Di Parma",
+       "description": "",
+       "price": 15,
+       "flags": [],
+       "guid": "d9537d48-ccdb-4d0b-889e-8e9b35372380"
       }
      ]
     },
@@ -2339,6 +2346,34 @@
        "price": 15,
        "flags": [],
        "guid": "00c97fa4-4325-40f7-9ed2-e93f9c16a341"
+      },
+      {
+       "name": "Rum Rum Reindeer",
+       "description": "White Rum, Diplomático Dark Rum, Tart Cherry, Coca-Cola",
+       "price": 18,
+       "flags": [],
+       "guid": "b4e39692-7f0e-4b00-af1b-632ca5b38eb0"
+      },
+      {
+       "name": "White Cranberry Cosmo",
+       "description": "Vodka, White Cranberry, Orange Liqueur, Lime",
+       "price": 18,
+       "flags": [],
+       "guid": "93f30cb9-29ca-47e1-9bdb-5e9f68bce281"
+      },
+      {
+       "name": "Yule Mule",
+       "description": "Doc’s Vodka, Cranberry, Orange, Goslings Ginger Beer",
+       "price": 18,
+       "flags": [],
+       "guid": "db0b440d-f646-4ba0-8e9a-3c61037836e4"
+      },
+      {
+       "name": "Sleigh Bell Spritz",
+       "description": "Pèpero, Cranberry, Prosecco, Soda Water",
+       "price": 18,
+       "flags": [],
+       "guid": "c8f24ea0-7188-4fdc-8799-8a0f5251f09d"
       }
      ]
     },

@@ -2,8 +2,8 @@
  "restaurant": "Vesuvio",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-12-01T22:31:21.704+0000",
- "updated": "2026-12-01T22:31:55.573Z",
+ "toastLastUpdated": "2026-12-02T04:18:09.676+0000",
+ "updated": "2026-12-02T12:11:54.962Z",
  "notes": [
   "Vesuvio is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -708,6 +708,13 @@
         "vg"
        ],
        "guid": "dc5909d7-55ee-44af-9f38-4c72a386855a"
+      },
+      {
+       "name": "Di Parma",
+       "description": "",
+       "price": 19,
+       "flags": [],
+       "guid": "4c36d57d-9a2f-4d92-aa82-686f33729714"
       }
      ]
     },
