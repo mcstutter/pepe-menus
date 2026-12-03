@@ -2,8 +2,8 @@
  "restaurant": "Little Napoli",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-12-02T02:59:04.534+0000",
- "updated": "2026-12-02T12:11:55.589Z",
+ "toastLastUpdated": "2026-12-03T22:53:15.107+0000",
+ "updated": "2026-12-03T22:54:42.706Z",
  "notes": [
   "Little Napoli is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -1095,7 +1095,7 @@
       {
        "name": "Sparkling",
        "description": "",
-       "price": 8,
+       "price": 9,
        "flags": [],
        "guid": "f3c179b4-4c5f-4f1a-9ca3-db31811f8d39"
       },
@@ -1121,42 +1121,42 @@
       {
        "name": "House Gin",
        "description": "",
-       "price": 7,
+       "price": 10,
        "flags": [],
        "guid": "a169c2cb-f4ec-4fe3-87a2-dd6640824c2d"
       },
       {
        "name": "House Rum",
        "description": "",
-       "price": 7,
+       "price": 10,
        "flags": [],
        "guid": "d400cd2d-63f2-4866-8fa3-ca1ad1ad6098"
       },
       {
        "name": "House Scotch",
        "description": "",
-       "price": 7,
+       "price": 10,
        "flags": [],
        "guid": "1df2a862-6b3f-4628-a4d4-d0b6c68bf003"
       },
       {
        "name": "House Tequila",
        "description": "",
-       "price": 7,
+       "price": 10,
        "flags": [],
        "guid": "59c06cf4-e1b0-443c-8753-68c01741beca"
       },
       {
        "name": "House Vodka",
        "description": "",
-       "price": 7,
+       "price": 10,
        "flags": [],
        "guid": "9aab1a7e-8c44-4dc3-a3d6-372b83ab8cde"
       },
       {
        "name": "House Whiskey",
        "description": "",
-       "price": 7,
+       "price": 10,
        "flags": [],
        "guid": "e2145fbb-7227-431b-987d-2335d48bd22c"
       }
