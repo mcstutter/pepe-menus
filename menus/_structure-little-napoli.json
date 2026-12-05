@@ -490,7 +490,7 @@
    {
     "name": "Large Format",
     "depth": 0,
-    "items": 5,
+    "items": 9,
     "visibility": [
      "ORDERING_PARTNERS",
      "TOAST_ONLINE_ORDERING",
@@ -540,7 +540,7 @@
    {
     "name": "Southern Italian Red",
     "depth": 1,
-    "items": 5,
+    "items": 6,
     "visibility": [
      "ORDERING_PARTNERS",
      "TOAST_ONLINE_ORDERING",
@@ -560,7 +560,7 @@
    {
     "name": "Super Tuscan",
     "depth": 1,
-    "items": 8,
+    "items": 9,
     "visibility": [
      "ORDERING_PARTNERS",
      "TOAST_ONLINE_ORDERING",
@@ -590,7 +590,7 @@
    {
     "name": "Pinot Noir",
     "depth": 1,
-    "items": 7,
+    "items": 8,
     "visibility": [
      "ORDERING_PARTNERS",
      "TOAST_ONLINE_ORDERING",
@@ -600,7 +600,7 @@
    {
     "name": "Cabernet Sauvignon",
     "depth": 1,
-    "items": 9,
+    "items": 10,
     "visibility": [
      "ORDERING_PARTNERS",
      "TOAST_ONLINE_ORDERING",

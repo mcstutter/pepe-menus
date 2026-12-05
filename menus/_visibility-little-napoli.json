@@ -2425,6 +2425,26 @@
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
+ "Wines / Large Format / Prunotto Colonnello MAG": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Wines / Large Format / Ruffino Ducale Oro MAG": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Wines / Large Format / Calafuria Pantone MAG": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Wines / Large Format / Marchese Antinori Riserva MAG": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
  "Wines / Half Bottles / Felsina Rancia HALF BTL": [
   "ORDERING_PARTNERS",
   "TOAST_ONLINE_ORDERING",
@@ -2455,7 +2475,7 @@
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
- "Wines / Sparkling / Contadi Costaldi Franciacorta BTL": [
+ "Wines / Sparkling / Contadi Castaldi Franciacorta BTL": [
   "ORDERING_PARTNERS",
   "TOAST_ONLINE_ORDERING",
   "POS"
@@ -2536,6 +2556,11 @@
   "POS"
  ],
  "Wines / Southern Italian Red / Mastro Taurasi Radici Riserva BTL": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Wines / Southern Italian Red / Mastro Stilema Taurasi Riserva BTL": [
   "ORDERING_PARTNERS",
   "TOAST_ONLINE_ORDERING",
   "POS"
@@ -2670,6 +2695,11 @@
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
+ "Wines / Super Tuscan / Ornellaia BTL": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
  "Wines / White + Rosé + Sparkling / Caraccioli Brut BTL": [
   "ORDERING_PARTNERS",
   "TOAST_ONLINE_ORDERING",
@@ -2750,6 +2780,11 @@
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
+ "Wines / Pinot Noir / Sense of Place PN BTL": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
  "Wines / Cabernet Sauvignon / Opus One BTL": [
   "ORDERING_PARTNERS",
   "TOAST_ONLINE_ORDERING",
@@ -2791,6 +2826,11 @@
   "POS"
  ],
  "Wines / Cabernet Sauvignon / Stag's Cask 23 BTL": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Wines / Cabernet Sauvignon / Quintessa BTL": [
   "ORDERING_PARTNERS",
   "TOAST_ONLINE_ORDERING",
   "POS"
