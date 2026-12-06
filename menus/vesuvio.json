@@ -2,8 +2,8 @@
  "restaurant": "Vesuvio",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-12-02T04:18:09.676+0000",
- "updated": "2026-12-02T12:11:54.962Z",
+ "toastLastUpdated": "2026-12-06T01:14:40.977+0000",
+ "updated": "2026-12-06T05:26:08.444Z",
  "notes": [
   "Vesuvio is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -2098,6 +2098,34 @@
        "price": 16,
        "flags": [],
        "guid": "1d0cfab3-15c7-4539-bf40-87da0bac5cb9"
+      },
+      {
+       "name": "Butterscotch Appletini",
+       "description": "",
+       "price": 18,
+       "flags": [],
+       "guid": "db16dd63-979f-4913-a977-ccb11d27455e"
+      },
+      {
+       "name": "Peppermint espresso Marini",
+       "description": "",
+       "price": 18,
+       "flags": [],
+       "guid": "723b356b-7cf9-4dcc-b527-31e56079fc67"
+      },
+      {
+       "name": "Holiday nog",
+       "description": "",
+       "price": 18,
+       "flags": [],
+       "guid": "bfaa2380-ee2e-460c-a662-3231950ff459"
+      },
+      {
+       "name": "Marshmallow martini",
+       "description": "",
+       "price": 18,
+       "flags": [],
+       "guid": "b35e12d8-1443-40a5-8578-0912adeb9218"
       }
      ]
     },

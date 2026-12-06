@@ -1817,6 +1817,23 @@
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
+ "Drinks / Cocktails / Butterscotch Appletini": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Drinks / Cocktails / Peppermint espresso Marini": [
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Drinks / Cocktails / Holiday nog": [
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Drinks / Cocktails / Marshmallow martini": [
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
  "Drinks / Cognac/Grappa / Delamain XO": [
   "TOAST_ONLINE_ORDERING",
   "POS"
