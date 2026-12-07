@@ -2,8 +2,8 @@
  "restaurant": "Vesuvio",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-12-07T02:11:04.118+0000",
- "updated": "2026-12-07T03:41:21.789Z",
+ "toastLastUpdated": "2026-12-07T23:57:21.859+0000",
+ "updated": "2026-12-07T23:59:47.561Z",
  "notes": [
   "Vesuvio is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -37,7 +37,7 @@
       },
       {
        "name": "Beef Carpaccio",
-       "description": "seared beef eye round, thinly sliced, with capers, dijon aioli, arugula, parmigiano, crostini",
+       "description": "capers, dijon aioli, arugula, parmigiano, crostini",
        "price": 25,
        "flags": [],
        "guid": "2802d2bf-5c85-44ba-a32f-810df19b6599"
@@ -74,7 +74,7 @@
       },
       {
        "name": "Pèpe Board",
-       "description": "our house cheese board, with ‘nduja, bumba, pepper jelly, crostini, cheese, and accoutrements",
+       "description": "all the best snacks in our pantry on one glorious cheese plate",
        "price": 22,
        "flags": [
         "h/s"
@@ -83,7 +83,7 @@
       },
       {
        "name": "Risotto Arancini (4)",
-       "description": "saffron-risotto arancini, marinara sauce",
+       "description": "crispy saffron-risotto, marinara",
        "price": 14,
        "flags": [
         "vg"
@@ -120,14 +120,14 @@
       },
       {
        "name": "Caesar",
-       "description": "romaine, chicories, house croutons, parmigiano, breadcrumb, anchovy",
+       "description": "romaine, radicchio, endive, house croutons, parmigiano, breadcrumb, white anchovy",
        "price": 16,
        "flags": [],
        "guid": "e8d7686b-1abc-4a95-ae92-a35031983108"
       },
       {
        "name": "Di Stefano",
-       "description": "mixed greens, local crispy goat cheese, roasted beets, fig-balsamic dressing",
+       "description": "crispy goat cheese, roasted beets, mixed greens, fig-balsamic vinaigrette",
        "price": 18,
        "flags": [
         "vg"
@@ -184,7 +184,7 @@
      "items": [
       {
        "name": "\"1944\" Lasagna",
-       "description": "house-made pasta sheets, meatballs, soppressata, pepperoni, house-made sausage, ricotta, mozzarella, marinara",
+       "description": "family recipe brought back by Pèpe’s father from World War II",
        "price": 34,
        "flags": [],
        "guid": "46d0241c-47ff-470a-8cba-f60827264ffa"
@@ -223,7 +223,7 @@
       },
       {
        "name": "Pasta Vesuviana",
-       "description": "'nduja + tomato passata sauce, young pecorino *spicy",
+       "description": "volcano-shaped pasta, spicy ‘nduja-tomato passata, young pecorino",
        "price": 29,
        "flags": [
         "h/s"
@@ -250,14 +250,14 @@
       },
       {
        "name": "Spaghetti & Meatballs \"Grandma Celia\"",
-       "description": "beef & pork meatballs, ragù Napoletano",
+       "description": "slow-simmered sunday ragù",
        "price": 32,
        "flags": [],
        "guid": "7da28b35-9872-454a-ade2-2fc955aa9360"
       },
       {
        "name": "Veal \"Osso Buco\" Ravioli",
-       "description": "mushrooms, porcini cream sauce",
+       "description": "slow-braised veal, wild mushroom, porcini cream reduction",
        "price": 35,
        "flags": [],
        "guid": "4bc4727e-7995-4943-9f3f-cb9c6006cb27"
@@ -285,7 +285,7 @@
      "items": [
       {
        "name": "Abruzzese",
-       "description": "goat cheese, mozz', basil pesto, tomato sauce, roasted tomato, pine nuts",
+       "description": "basil pesto, roasted tomato, pine nuts, goat cheese, mozz’, tomato sauce",
        "price": 24,
        "flags": [
         "vg"
@@ -301,7 +301,7 @@
       },
       {
        "name": "Diavola",
-       "description": "spicy soppressata, tomato sauce, PÈPE Bumba, mozz', provola",
+       "description": "soppressata, pèpe bumba calabrian chili, provola, mozz’, tomato sauce",
        "price": 25,
        "flags": [
         "h/s"
@@ -310,7 +310,7 @@
       },
       {
        "name": "Fangool",
-       "description": "pepperoni, hot honey, ranch, mozz', tomato sauce",
+       "description": "pepperoni, hot honey drizzle, ranch, mozz’, tomato sauce",
        "price": 26,
        "flags": [
         "h/s"
@@ -319,7 +319,7 @@
       },
       {
        "name": "Margherita \"dal 1889\"",
-       "description": "tomato sauce, fior di latte mozz', basil",
+       "description": "mozz’, basil, tomato sauce",
        "price": 22,
        "flags": [
         "vg"
@@ -335,14 +335,14 @@
       },
       {
        "name": "San Vito",
-       "description": "house-made spicy sausage, peppers, onions, mozz', tomato sauce",
+       "description": "housemade italian sausage, peppers, onions, mozz’, tomato sauce",
        "price": 25,
        "flags": [],
        "guid": "6d485925-b623-41e8-8aeb-6bee8e9a683a"
       },
       {
        "name": "White Truffle Pie",
-       "description": "mushrooms, cambozola, mozz', white truffle oil, caramelized onions (no tomato sauce)",
+       "description": "mushrooms, cambozola, truffle oil, caramelized onions, mozz’",
        "price": 26,
        "flags": [
         "vg"
@@ -351,7 +351,7 @@
       },
       {
        "name": "Di Parma",
-       "description": "mozz', prosciutto, arugula, parmigiano (no tomato)",
+       "description": "mozz’, prosciutto, arugula, parmigiano (no tomato)",
        "price": 28,
        "flags": [],
        "guid": "04308611-cd32-4fce-b7dd-9829701813dc"
@@ -370,14 +370,14 @@
       },
       {
        "name": "McSuvio Burger",
-       "description": "Carmel Bakery brioche bun, caramelized onions, cambozola, chipotle aioli, \"way good\" fries",
+       "description": "8 oz. custom-ground patty, onion confit, cambozola, aioli, ‘way-good’ fries",
        "price": 27,
        "flags": [],
        "guid": "5652acf2-f791-42fb-8569-89aa641c4ca2"
       },
       {
        "name": "Salmon",
-       "description": "Sardinian fregola, lobster cream sauce, grilled asparagus",
+       "description": "sardinian fregola ‘agrodolce’, asparagus, lobster cream sauce",
        "price": 42,
        "flags": [],
        "guid": "6212dede-d6a0-4bc3-9980-62ad057ef0c3"
@@ -424,7 +424,7 @@
       },
       {
        "name": "Cioppino Rosso",
-       "description": "tomato & wine based seafood stew with garlic bread",
+       "description": "the legendary tomato-seafood stew of Italian fishermen of Monterey Bay. add spaghetti +5",
        "price": 39,
        "flags": [],
        "guid": "20c1a833-f1cb-4c58-9777-f0a261513e7e"
@@ -440,7 +440,7 @@
       },
       {
        "name": "Hobo Stew",
-       "description": "beef short-rib, potato, carrot, celery, gnocchi, black pepper",
+       "description": "slow-braised short rib, potatoes, carrots, celery, gnocchi, cracked black pepper broth",
        "price": 40,
        "flags": [],
        "guid": "4b84e4ce-8304-48c5-98f3-85187a7de640"
@@ -454,7 +454,7 @@
       },
       {
        "name": "Seafood Risotto",
-       "description": "white prawns, bay scallops, PÈPE Bumba Risotto, house-made spicy 'nduja, lobster reduction",
+       "description": "prawns, bay scallops, ‘nduja (soft, spicy salumi), pèpe bumba calabrian chili risotto",
        "price": 36,
        "flags": [
         "h/s"
@@ -470,7 +470,7 @@
       },
       {
        "name": "Chicken Vesuvio",
-       "description": "half organic mary's chicken, mashed potatoes, garlic broccoli",
+       "description": "half organic mary’s chicken, mashed potatoes, garlic broccoli",
        "price": 38,
        "flags": [],
        "guid": "5de0da58-01ee-458c-b40e-8b4a71f357e3"
@@ -527,7 +527,7 @@
       },
       {
        "name": "Truffle-Parmesan Fries",
-       "description": "with parmigiano reggiano",
+       "description": "",
        "price": 16,
        "flags": [
         "vg"
@@ -549,7 +549,7 @@
      "items": [
       {
        "name": "Artichoke Arancini (4)",
-       "description": "fresh Scattini Farms baby artichokes, fried in a tempura batter, lemon-garlic-herb aioli",
+       "description": "aioli della casa",
        "price": 10,
        "flags": [
         "vg"
@@ -593,7 +593,7 @@
       },
       {
        "name": "Risotto Arancini (4)",
-       "description": "saffron-risotto arancini, marinara sauce",
+       "description": "crispy saffron-risotto, marinara",
        "price": 10,
        "flags": [
         "vg"
@@ -602,14 +602,14 @@
       },
       {
        "name": "Sausage & Peppers",
-       "description": "spicy sausage with peppers, onions, crispy polenta, fontina fonduta",
+       "description": "smoked sausage, peppers & onions, crispy polenta, fontina",
        "price": 16,
        "flags": [],
        "guid": "0bb3bac5-f342-466a-bbf4-4219ec370632"
       },
       {
        "name": "Steamed Clams & Mussels",
-       "description": "lemon-caper cream sauce",
+       "description": "clams, mussels, lemon, caper, saffron-cream, crostini",
        "price": 14,
        "flags": [],
        "guid": "af35767d-bc2f-4f99-830f-5d75f0cf17a0"
@@ -630,14 +630,14 @@
      "items": [
       {
        "name": "Pollo Pazzo",
-       "description": "fire-grilled chicken breast sandwich, mozz'. tomato, onion, chipotle aioli, \"way-good\" seasoned fries",
+       "description": "fire-grilled chicken breast sandwich, mozz’, tomato, onion, chipotle aioli, “way good” seasoned fries",
        "price": 16,
        "flags": [],
        "guid": "9f096cbf-0384-4702-9fd9-5c91f295c1d6"
       },
       {
        "name": "McSuvio Burger",
-       "description": "Carmel Bakery brioche bun, caramelized onions, cambozola, chipotle aioli, \"way good\" fries",
+       "description": "8 oz. custom-ground patty, onion confit, cambozola, aioli, ‘way-good’ fries",
        "price": 16,
        "flags": [],
        "guid": "9f292668-c515-4db3-9c80-8f71ce32f1c3"
@@ -649,7 +649,7 @@
      "items": [
       {
        "name": "Abruzzese",
-       "description": "goat cheese, mozz', basil pesto, tomato sauce, roasted tomato, pine nuts",
+       "description": "basil pesto, roasted tomato, pine nuts, goat cheese, mozz’, tomato sauce",
        "price": 19,
        "flags": [
         "vg"
@@ -665,21 +665,21 @@
       },
       {
        "name": "Diavola",
-       "description": "spicy soppressata, tomato sauce, PÈPE Bumba, mozz', provola",
+       "description": "soppressata, pèpe bumba calabrian chili, provola, mozz’, tomato sauce",
        "price": 19,
        "flags": [],
        "guid": "9d470116-5953-4ae6-96e5-4220198781ae"
       },
       {
        "name": "Fangool",
-       "description": "pepperoni, hot honey, ranch, mozz’, tomato sauce",
+       "description": "pepperoni, hot honey drizzle, ranch, mozz’, tomato sauce",
        "price": 19,
        "flags": [],
        "guid": "80dd741d-6639-4e10-a4c8-074b05cb251e"
       },
       {
        "name": "Margherita \"dal 1889\"",
-       "description": "tomato sauce, fior di latte mozz', basil",
+       "description": "mozz’, basil, tomato sauce",
        "price": 18.5,
        "flags": [
         "vg"
@@ -695,14 +695,14 @@
       },
       {
        "name": "San Vito",
-       "description": "house-made spicy sausage, peppers, onions, mozz', tomato sauce",
+       "description": "housemade italian sausage, peppers, onions, mozz’, tomato sauce",
        "price": 19,
        "flags": [],
        "guid": "8ac0eb5b-d651-4ef4-b51e-13d3eaab8fc1"
       },
       {
        "name": "White Truffle Pie",
-       "description": "mushrooms, cambozola, mozz', white truffle oil, caramelized onions (no tomato sauce)",
+       "description": "mushrooms, cambozola, truffle oil, caramelized onions, mozz’",
        "price": 19,
        "flags": [
         "vg"
@@ -711,7 +711,7 @@
       },
       {
        "name": "Di Parma",
-       "description": "",
+       "description": "mozz’, prosciutto, arugula, parmigiano (no tomato)",
        "price": 19,
        "flags": [],
        "guid": "4c36d57d-9a2f-4d92-aa82-686f33729714"
@@ -914,7 +914,7 @@
       },
       {
        "name": "Black & White Cannoli",
-       "description": "",
+       "description": "pair with: Amaro Nonino",
        "price": 11,
        "flags": [],
        "guid": "b0b64c88-a540-43b1-839b-adcf90c5d94d"

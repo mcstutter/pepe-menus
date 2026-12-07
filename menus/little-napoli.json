@@ -2,8 +2,8 @@
  "restaurant": "Little Napoli",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-12-04T23:40:22.928+0000",
- "updated": "2026-12-05T00:31:55.158Z",
+ "toastLastUpdated": "2026-12-07T23:58:52.894+0000",
+ "updated": "2026-12-07T23:59:48.201Z",
  "notes": [
   "Little Napoli is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -30,7 +30,7 @@
       },
       {
        "name": "Beef Carpaccio",
-       "description": "seared eye round, thinly sliced, capers, dijon aioli, arugula, parmigiano, crostini",
+       "description": "capers, dijon aioli, arugula, parmigiano, crostini",
        "price": 25,
        "flags": [],
        "guid": "2961899b-dcf5-4fc8-9f6c-0bbe7763a9b6"
@@ -327,7 +327,7 @@
       },
       {
        "name": "Di Parma",
-       "description": "mozz', prosciutto, arugula, parmigiano (no tomato)",
+       "description": "mozz’, prosciutto, arugula, parmigiano (no tomato)",
        "price": 28,
        "flags": [],
        "guid": "d4371246-7b6e-447b-8cfd-52d163d21b41"
@@ -339,7 +339,7 @@
      "items": [
       {
        "name": "Steak Frites",
-       "description": "16 oz. harris ranch rib-eye, maître d’ butter, truffle-parmigiano fries",
+       "description": "16 oz. harris ranch rib-eye, maître d’ butter, truffle-parmigiano fries. house style: medium rare+, cooked to 137° for optimal texture and flavor. this exacting preparation does not allow for exceptions.",
        "price": 58,
        "flags": [],
        "guid": "7a75efdc-0e2c-4a74-ab2e-6f35fcab3931"
@@ -527,7 +527,7 @@
       },
       {
        "name": "Beef Carpaccio",
-       "description": "seared eye round, thinly sliced, capers, dijon aioli, arugula, parmigiano, crostini",
+       "description": "capers, dijon aioli, arugula, parmigiano, crostini",
        "price": 25,
        "flags": [],
        "guid": "2f30ebd2-9651-4ef1-807a-b547f03a34d3"
@@ -543,7 +543,7 @@
       },
       {
        "name": "Risotto Arancini (4)",
-       "description": "saffron-risotto arancini, marinara sauce",
+       "description": "crispy saffron-risotto, marinara sauce",
        "price": 14,
        "flags": [],
        "guid": "f6f17d70-b28a-44fc-afbf-8dfbfa87db48"
@@ -785,7 +785,7 @@
       },
       {
        "name": "Di Parma",
-       "description": "mozz', prosciutto, arugula, parmigiano (no tomato)",
+       "description": "mozz’, prosciutto, arugula, parmigiano (no tomato)",
        "price": 28,
        "flags": [],
        "guid": "d4371246-7b6e-447b-8cfd-52d163d21b41"
@@ -893,7 +893,7 @@
      "items": [
       {
        "name": "Artichoke Crocchette (2)",
-       "description": "",
+       "description": "house aioli",
        "price": 8,
        "flags": [
         "vg"
@@ -902,14 +902,14 @@
       },
       {
        "name": "Caesar",
-       "description": "",
+       "description": "romaine, anchovy, house croutons",
        "price": 8,
        "flags": [],
        "guid": "13e15d9d-01c5-448a-88ce-bf7d671c8763"
       },
       {
        "name": "Di Stefano",
-       "description": "",
+       "description": "mixed local lettuces, crispy goat cheese, beets, fig-balsamic dressing",
        "price": 8,
        "flags": [
         "vg"
@@ -918,7 +918,7 @@
       },
       {
        "name": "Garlic Bread",
-       "description": "",
+       "description": "marinara sauce",
        "price": 8,
        "flags": [
         "vg"
@@ -927,14 +927,14 @@
       },
       {
        "name": "Meatball Lollipops (2)",
-       "description": "",
+       "description": "marinara",
        "price": 8,
        "flags": [],
        "guid": "1e1a4049-0f1c-47a1-906e-471b16ab54a7"
       },
       {
        "name": "Risotto Arancini (2)",
-       "description": "",
+       "description": "marinara",
        "price": 8,
        "flags": [
         "vg"
@@ -952,7 +952,7 @@
       },
       {
        "name": "Truffle Gnocchi",
-       "description": "",
+       "description": "fontina, olio di tartufo bianco, parmigiano",
        "price": 8,
        "flags": [
         "vg"
@@ -980,7 +980,7 @@
      "items": [
       {
        "name": "Margherita",
-       "description": "",
+       "description": "tomato, fior di latte mozz’, basil",
        "price": 15,
        "flags": [
         "vg"
@@ -989,14 +989,14 @@
       },
       {
        "name": "Diavola",
-       "description": "",
+       "description": "tomato, mozz’, soppressata, provola, pèpe bumba",
        "price": 15,
        "flags": [],
        "guid": "89e6e232-4208-480d-9352-fd767500187c"
       },
       {
        "name": "White Truffle Pie",
-       "description": "",
+       "description": "mozz’, caramelized onions, mixed mushrooms, cambozola, olio di tartufo",
        "price": 15,
        "flags": [
         "vg"
@@ -1005,7 +1005,7 @@
       },
       {
        "name": "Abruzzese",
-       "description": "",
+       "description": "tomato, mozz’, basil pesto, goat cheese, roasted tomato, pine nuts",
        "price": 15,
        "flags": [
         "vg"
@@ -1014,14 +1014,14 @@
       },
       {
        "name": "San Vito",
-       "description": "",
+       "description": "tomato, mozz’, house italian sausage, peppers & onions agrodolce",
        "price": 15,
        "flags": [],
        "guid": "aa73d51b-9dc0-4f4c-89fa-7b244d7865f9"
       },
       {
        "name": "Di Parma",
-       "description": "",
+       "description": "mozz’, prosciutto, arugula, parmigiano (no tomato)",
        "price": 15,
        "flags": [],
        "guid": "d9537d48-ccdb-4d0b-889e-8e9b35372380"
@@ -1033,35 +1033,35 @@
      "items": [
       {
        "name": "Alitalia",
-       "description": "",
+       "description": "Bombay Sapphire Gin, P31 Green Aperitivo, Luxardo Maraschino, Lemon, Pineapple",
        "price": 10,
        "flags": [],
        "guid": "d4ab1ee9-0afb-4f32-94cf-69ca8efbf231"
       },
       {
        "name": "Benevento Beach Club",
-       "description": "",
+       "description": "Hendrick’s Gin, Liquore Strega, Almond Orgeat, Lemon, Pèpero",
        "price": 10,
        "flags": [],
        "guid": "d74bf442-b10e-4f37-b38b-0b991e9366a5"
       },
       {
        "name": "Bougainvillea",
-       "description": "",
+       "description": "Blanco Tequila, DPL Hibiscus Liqueur, Strawberry Shrub, Lime, Ginger Beer, Butterfly Pea Flower",
        "price": 10,
        "flags": [],
        "guid": "54ba441a-d832-4db0-b663-b5981bfea603"
       },
       {
        "name": "DPL Negroni",
-       "description": "",
+       "description": "Doc Pèpe’s Lab Barrel-Aged Negroni",
        "price": 10,
        "flags": [],
        "guid": "ab21ee44-87ae-4ea8-9c59-bf297c239a7a"
       },
       {
        "name": "Espresso Martini",
-       "description": "",
+       "description": "Vodka, Espresso, Doc Pèpe’s Lab Espresso Liqueur",
        "price": 10,
        "flags": [],
        "guid": "1a35e7d5-6385-40f5-9dab-4771329d2b10"
@@ -1189,14 +1189,14 @@
       },
       {
        "name": "Cream Pie",
-       "description": "",
+       "description": "seasonal fruit, bavarian cream, big enough to share",
        "price": 20,
        "flags": [],
        "guid": "06193067-3b19-405f-9576-c395b18fe04d"
       },
       {
        "name": "Crème Brûlée",
-       "description": "",
+       "description": "pair with: Vin Santo",
        "price": 12,
        "flags": [],
        "guid": "83371982-afc9-4bbc-8e71-bf78e08a30c1"
@@ -1210,14 +1210,14 @@
       },
       {
        "name": "Tiramisù",
-       "description": "",
+       "description": "pair with: Greco’s Nightcap",
        "price": 14,
        "flags": [],
        "guid": "77291164-95ed-47b8-a1b1-ac5bed378dcd"
       },
       {
        "name": "Black & White Cannoli",
-       "description": "",
+       "description": "pair with: Amaro Nonino",
        "price": 11,
        "flags": [],
        "guid": "c2d43ca4-4c92-41af-86a1-60c7019d8795"
