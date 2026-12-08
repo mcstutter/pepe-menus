@@ -2,8 +2,8 @@
  "restaurant": "Vesuvio",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-12-07T23:57:21.859+0000",
- "updated": "2026-12-07T23:59:47.561Z",
+ "toastLastUpdated": "2026-12-08T00:07:26.614+0000",
+ "updated": "2026-12-08T00:10:28.663Z",
  "notes": [
   "Vesuvio is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -184,7 +184,7 @@
      "items": [
       {
        "name": "\"1944\" Lasagna",
-       "description": "family recipe brought back by Pèpe’s father from World War II",
+       "description": "family recipe brought back by Pèpe’s father from World War II. contains pork",
        "price": 34,
        "flags": [],
        "guid": "46d0241c-47ff-470a-8cba-f60827264ffa"
@@ -250,7 +250,7 @@
       },
       {
        "name": "Spaghetti & Meatballs \"Grandma Celia\"",
-       "description": "slow-simmered sunday ragù",
+       "description": "slow-simmered sunday ragù. contains pork",
        "price": 32,
        "flags": [],
        "guid": "7da28b35-9872-454a-ade2-2fc955aa9360"

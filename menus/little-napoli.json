@@ -2,8 +2,8 @@
  "restaurant": "Little Napoli",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-12-07T23:58:52.894+0000",
- "updated": "2026-12-07T23:59:48.201Z",
+ "toastLastUpdated": "2026-12-08T00:09:10.481+0000",
+ "updated": "2026-12-08T00:10:29.537Z",
  "notes": [
   "Little Napoli is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -2216,28 +2216,28 @@
      "items": [
       {
        "name": "Pepero Spritz",
-       "description": "",
+       "description": "Our version of the trendy summertime drink",
        "price": 16,
        "flags": [],
        "guid": "f80e1cfc-fe0a-4c1f-aeb2-3296324c728d"
       },
       {
        "name": "Pepecello Spritz",
-       "description": "",
+       "description": "Limoncello, Prosecco, Basil, Mint",
        "price": 16,
        "flags": [],
        "guid": "4068cc64-ac57-463a-b0f0-a055e402954c"
       },
       {
        "name": "DPL Old Fashion",
-       "description": "",
+       "description": "Kentucky Straight Bourbon Whiskey, Cane Sugar, Aromatic Bitters, Cherry Juice, Orange & Cherry Slice",
        "price": 18,
        "flags": [],
        "guid": "68396b3b-c21f-4415-b806-acf0751ad311"
       },
       {
        "name": "DPL Old Fashioned Reserve",
-       "description": "",
+       "description": "Classic Rye Old Fashioned Cocktail Aged One Year in Rum Barrels",
        "price": 20,
        "flags": [],
        "guid": "55c2fc87-b0e7-4a7f-adf2-d10fdfde34b6"
@@ -2251,140 +2251,140 @@
       },
       {
        "name": "Lido Spritz",
-       "description": "",
+       "description": "Raspberry, Elderflower, Prosecco, Mint",
        "price": 16,
        "flags": [],
        "guid": "6b61e47b-2b59-4b2b-a599-312ef51b26b5"
       },
       {
        "name": "DPL Manhattan",
-       "description": "",
+       "description": "Straight Bourbon Whiskey, Italian Vermouth, Aromatic Bitters, Aged in American Port Barrels",
        "price": 18,
        "flags": [],
        "guid": "8141fa56-c060-468b-bd9f-094b6fb45407"
       },
       {
        "name": "DPL Manhattan Reserve",
-       "description": "",
+       "description": "Classic Rye Manhattan Cocktail Aged One Year in Tawny Port Casks",
        "price": 20,
        "flags": [],
        "guid": "367526f5-be87-499d-894b-321eab03d09a"
       },
       {
        "name": "DPL Negroni",
-       "description": "",
+       "description": "London Dry Gin, Vermouth, Campari, Orange",
        "price": 18,
        "flags": [],
        "guid": "99c82564-fde3-4aa5-ada5-101d6ecf3e6e"
       },
       {
        "name": "Bellini Spritz",
-       "description": "",
+       "description": "Peach, Elderflower",
        "price": 16,
        "flags": [],
        "guid": "89c228d6-c7aa-4a43-8667-e5f2f6bf8f4f"
       },
       {
        "name": "Salento Spritz",
-       "description": "",
+       "description": "P31 Aperitivo, Prosecco. Bright Green!",
        "price": 15,
        "flags": [],
        "guid": "b1a8e0c4-ad89-41cf-9e1e-a52748bf14dd"
       },
       {
        "name": "Alitalia",
-       "description": "",
+       "description": "Bombay Sapphire Gin, P31 Green Aperitivo, Luxardo Maraschino, Lemon, Pineapple",
        "price": 18,
        "flags": [],
        "guid": "a9171882-8b2d-4b24-8914-3129839c5a1a"
       },
       {
        "name": "Benevento Beach Club",
-       "description": "",
+       "description": "Hendrick’s Gin, Liquore Strega, Almond Orgeat, Lemon, Pèpero",
        "price": 18,
        "flags": [],
        "guid": "d2a7b054-9e2a-42b8-bdc3-780a90e56881"
       },
       {
        "name": "Bougainvillea",
-       "description": "",
+       "description": "Blanco Tequila, DPL Hibiscus Liqueur, Strawberry Shrub, Lime, Ginger Beer, Butterfly Pea Flower",
        "price": 18,
        "flags": [],
        "guid": "4cde5159-7015-483a-b841-cff770e6ad63"
       },
       {
        "name": "Dolce & Amaro",
-       "description": "",
+       "description": "Amaro Montenegro, Amaro del Capo, Rabarbaro Zucca, Orange Marmalade, Lime",
        "price": 18,
        "flags": [],
        "guid": "f889184c-8e3b-4057-91b2-a87a188f60e2"
       },
       {
        "name": "Jersey Fling",
-       "description": "",
+       "description": "Templeton Rye Whiskey, DPL Ginger & Pear Liqueurs, Lemon, Pineapple, DPL Tiki Bitters",
        "price": 18,
        "flags": [],
        "guid": "fc25930c-e19e-455f-a214-f7a5a14711c8"
       },
       {
        "name": "On The Catwalk",
-       "description": "",
+       "description": "Malfy Blood-Orange Gin, Italicus Rosolio, Housemade Raspberry Shrub, Valdo Prosecco, Lemon",
        "price": 18,
        "flags": [],
        "guid": "a185499c-10a4-44ec-8552-ea77ddaaa89a"
       },
       {
        "name": "Pepecello Drop",
-       "description": "",
+       "description": "Pèpecello Limoncello, Citrus Vodka, Housemade Raspberry Shrub, Lemon",
        "price": 18,
        "flags": [],
        "guid": "7551dfab-c379-491a-8170-f5130e8cae47"
       },
       {
        "name": "Piccantina",
-       "description": "",
+       "description": "Blanco Tequila, Pèpecello, Jalapeño, Lemon, Limonata Soda",
        "price": 18,
        "flags": [],
        "guid": "d31d1868-79c6-479b-b589-6a4ea903322f"
       },
       {
        "name": "Tenebroso",
-       "description": "",
+       "description": "Vida Mezcal, Dark Rum, DPL Bitter Italiano, DPL Espresso Liqueur, DPL Chocolate Bitters",
        "price": 18,
        "flags": [],
        "guid": "0adfab16-b401-4f84-9fc3-7a1dab4013f8"
       },
       {
        "name": "Three Tenors",
-       "description": "",
+       "description": "Spiced Rum, Luxardo Amaretto, DPL Espresso Liqueur",
        "price": 16,
        "flags": [],
        "guid": "596c69a2-6ac5-4241-ad72-91418155a22a"
       },
       {
        "name": "Greco's Nightcap",
-       "description": "",
+       "description": "Fernet Branca, DPL Espresso Liqueur, Espresso",
        "price": 16,
        "flags": [],
        "guid": "dd86ed9d-e527-4588-9b8b-256499855148"
       },
       {
        "name": "Chocolate Martini",
-       "description": "",
+       "description": "Doc’s Vodka, Dorda Chocolate Liqueur, Frangelico, Baileys",
        "price": 16,
        "flags": [],
        "guid": "af358795-cb28-4acd-a20e-9de826f53df3"
       },
       {
        "name": "Espresso Martini",
-       "description": "",
+       "description": "Doc’s Vodka, Espresso, DPL Espresso Liqueur",
        "price": 16,
        "flags": [],
        "guid": "b580973a-1d3f-4036-b6cf-8b740d8f30d4"
       },
       {
        "name": "Amaro Flight",
-       "description": "",
+       "description": "Vecchio Amaro del Capo, Amaro Montenegro, Rucolino",
        "price": 20,
        "flags": [],
        "guid": "a1fc15e2-28db-42a1-8248-ca2be90bee3d"
