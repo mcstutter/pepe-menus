@@ -2,8 +2,8 @@
  "restaurant": "Vesuvio",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-12-08T00:10:37.672+0000",
- "updated": "2026-12-08T00:12:17.238Z",
+ "toastLastUpdated": "2026-12-08T00:27:31.921+0000",
+ "updated": "2026-12-08T00:30:41.564Z",
  "notes": [
   "Vesuvio is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -2107,21 +2107,21 @@
        "guid": "db16dd63-979f-4913-a977-ccb11d27455e"
       },
       {
-       "name": "Peppermint espresso Marini",
+       "name": "Peppermint Mocha Espresso Martini",
        "description": "Doc’s Vodka, Doc Pèpe’s Lab Espresso Liqueur, fresh espresso, peppermint schnapps, chocolate",
        "price": 18,
        "flags": [],
        "guid": "723b356b-7cf9-4dcc-b527-31e56079fc67"
       },
       {
-       "name": "Holiday nog",
+       "name": "Holiday Nog Martini",
        "description": "homemade eggnog, Baileys, whiskey, brandy, homemade whip, mini Carmel Bakery cookie",
        "price": 18,
        "flags": [],
        "guid": "bfaa2380-ee2e-460c-a662-3231950ff459"
       },
       {
-       "name": "Marshmallow martini",
+       "name": "Toasted Marshmallow Martini",
        "description": "Doc’s Vodka, Baileys, biscotti liqueur, chocolate, cookie butter, toasted marshmallow fluff. The Starlight Lounge only",
        "price": 18,
        "flags": [],

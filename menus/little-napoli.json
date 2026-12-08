@@ -2,8 +2,8 @@
  "restaurant": "Little Napoli",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-12-08T00:09:10.481+0000",
- "updated": "2026-12-08T00:10:29.537Z",
+ "toastLastUpdated": "2026-12-08T00:29:38.563+0000",
+ "updated": "2026-12-08T00:30:42.122Z",
  "notes": [
   "Little Napoli is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -169,7 +169,7 @@
      "items": [
       {
        "name": "\"1944\" Lasagna",
-       "description": "family recipe brought back by Pèpe’s father from World War II",
+       "description": "family recipe brought back by Pèpe’s father from World War II. contains pork",
        "price": 34,
        "flags": [],
        "guid": "670545e7-8f2c-4cb3-a1a5-4903ff7c61ff"
@@ -233,7 +233,7 @@
       },
       {
        "name": "Spaghetti & Meatballs",
-       "description": "slow-simmered sunday ragù",
+       "description": "slow-simmered sunday ragù. contains pork",
        "price": 32,
        "flags": [],
        "guid": "79588f03-771e-46be-ba56-b016007cedce"
@@ -643,7 +643,7 @@
      "items": [
       {
        "name": "1944 Lasagna",
-       "description": "family recipe brought back by Pèpe’s father from World War II",
+       "description": "family recipe brought back by Pèpe’s father from World War II. contains pork",
        "price": 34,
        "flags": [],
        "guid": "3e15c62c-41f0-4af3-b1d9-5004b4b63fb2"
@@ -689,7 +689,7 @@
       },
       {
        "name": "Spaghetti & Meatballs",
-       "description": "slow-simmered sunday ragù",
+       "description": "slow-simmered sunday ragù. contains pork",
        "price": 32,
        "flags": [],
        "guid": "abac2164-c33b-49b8-9fd9-045802a6ae16"
@@ -2243,13 +2243,6 @@
        "guid": "55c2fc87-b0e7-4a7f-adf2-d10fdfde34b6"
       },
       {
-       "name": "Bosco Spritz",
-       "description": "",
-       "price": 16,
-       "flags": [],
-       "guid": "18637915-9c8d-4d3a-bebe-fa94d44d6aa8"
-      },
-      {
        "name": "Lido Spritz",
        "description": "Raspberry, Elderflower, Prosecco, Mint",
        "price": 16,
@@ -2287,7 +2280,7 @@
       {
        "name": "Salento Spritz",
        "description": "P31 Aperitivo, Prosecco. Bright Green!",
-       "price": 15,
+       "price": 16,
        "flags": [],
        "guid": "b1a8e0c4-ad89-41cf-9e1e-a52748bf14dd"
       },
@@ -2388,20 +2381,6 @@
        "price": 20,
        "flags": [],
        "guid": "a1fc15e2-28db-42a1-8248-ca2be90bee3d"
-      },
-      {
-       "name": "Mimosa",
-       "description": "",
-       "price": 16,
-       "flags": [],
-       "guid": "d9649755-c343-4083-8c84-2d6799d4ef67"
-      },
-      {
-       "name": "Pepecello Flight",
-       "description": "",
-       "price": 15,
-       "flags": [],
-       "guid": "00c97fa4-4325-40f7-9ed2-e93f9c16a341"
       },
       {
        "name": "Rum Rum Reindeer",
