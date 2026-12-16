@@ -2104,6 +2104,11 @@
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
+ "Drinks / Tequila / Fortaleza Reposado": [
+  "ORDERING_PARTNERS",
+  "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
  "Drinks / Vodka / Grey Goose": [
   "ORDERING_PARTNERS",
   "TOAST_ONLINE_ORDERING",

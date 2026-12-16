@@ -422,7 +422,7 @@
    {
     "name": "Tequila",
     "depth": 0,
-    "items": 19,
+    "items": 20,
     "visibility": [
      "ORDERING_PARTNERS",
      "TOAST_ONLINE_ORDERING",
