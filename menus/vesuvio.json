@@ -2,8 +2,8 @@
  "restaurant": "Vesuvio",
  "location": "Carmel-by-the-Sea",
  "source": "toast",
- "toastLastUpdated": "2026-12-22T00:13:32.270+0000",
- "updated": "2026-12-22T04:01:49.130Z",
+ "toastLastUpdated": "2026-12-23T03:28:54.297+0000",
+ "updated": "2026-12-23T04:30:18.141Z",
  "notes": [
   "Vesuvio is a cash-free business.",
   "Items marked vg are vegetarian, but our kitchen is not. Please let us know of any severe dietary restrictions.",
@@ -142,7 +142,7 @@
        "guid": "7fec87e4-918a-440d-bb6f-18e8cc9085bb"
       },
       {
-       "name": "Strawberry & Gorgonzola Salad",
+       "name": "Pear & Gorgonzola Salad",
        "description": "mixed local lettuces, candied walnuts, red onion, champagne vinaigrette",
        "price": 18,
        "flags": [
