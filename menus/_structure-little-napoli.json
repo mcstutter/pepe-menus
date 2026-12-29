@@ -412,7 +412,7 @@
    {
     "name": "Scotch",
     "depth": 0,
-    "items": 15,
+    "items": 17,
     "visibility": [
      "ORDERING_PARTNERS",
      "TOAST_ONLINE_ORDERING",
