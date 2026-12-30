@@ -2096,7 +2096,7 @@
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
- "Drinks / Scotch / Glenlivet 12 ": [
+ "Drinks / Scotch / Glenlivet 12": [
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
@@ -2160,7 +2160,7 @@
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
- "Drinks / Scotch / Yamazaki 12 ": [
+ "Drinks / Scotch / Yamazaki 12": [
   "TOAST_ONLINE_ORDERING",
   "POS"
  ],
@@ -2170,6 +2170,12 @@
  ],
  "Drinks / Scotch / Dalmore 12yr": [
   "TOAST_ONLINE_ORDERING",
+  "POS"
+ ],
+ "Drinks / Scotch / Macallan Time Space 1oz": [
+  "POS"
+ ],
+ "Drinks / Scotch / Macallan Time Space 2oz": [
   "POS"
  ],
  "Drinks / Tequila / House Tequila": [
